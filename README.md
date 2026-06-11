@@ -13,7 +13,7 @@ A comprehensive Face Recognition-based Attendance System with Google Sheets inte
 
 ## Prerequisites
 
-- Python 3.8+ (Python 3.13 supported)
+- Python 3.8
 - A webcam
 - A Google Cloud Project with Google Sheets API enabled (if using Sheets integration)
 - A Gmail account with an App Password (if using email notifications)
